@@ -62,9 +62,11 @@ Sistema proprietário focado em simulação de capacidade crítica, programaçã
 | Introdução ao Git e Github - DIO | [GitLab](https://gitlab.com/rapassos/DIO-introducaoAoGitEGithub) | Repositório do curso de introdução ao git e github (neste caso Gitlab) |
 | Introdução ao PHP Moderno - DIO | [GitLab](https://gitlab.com/rapassos/DIO-introducaoAoPhpModerno) | Repositório do curso básico de introdução ao PHP moderno - POO, Composer e boas práticas |
 | Javascript ES6 Essencial - DIO | [GitLab](https://gitlab.com/rapassos/DIO-javascriptES6Essencial) | Repositório do curso de Javascript padrão ES6 |
+| Joga da forca - Java | [GitLab](https://gitlab.com/rapassos/jogoDaForcaJava) | Jogo da forca em Java |
 | Laboratório Open Source - DIO | [GitHub](https://github.com/rapassos/dio-lab-open-source) | Repositório do lab "Contribuindo em um Projeto Open Source no GitHub" |
 | Programação para Internet com Javascript - DIO | [GitLab](https://gitlab.com/rapassos/DIO-programacaoParaInternetComJavascript) | - |
 | Trilha Python Dio (Fork) - DIO | [GitLab](https://gitlab.com/rapassos/DIO-trilhaPythonDioFork) | Fork da trilha Python da DIO - Material de referência e exercícios |
+
 
 ---
 
