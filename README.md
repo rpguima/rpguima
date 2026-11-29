@@ -16,15 +16,6 @@ Atualmente focando em:
 
 ---
 
-## 🚀 Projeto em Destaque
-
-### 🛠️ [Smart Production Planner](https://github.com/rapassos) — *Em Desenvolvimento Ativo*
-Sistema proprietário focado em simulação de capacidade crítica, programação avançada de recursos industriais e automação da tomada de decisão operacional para o chão de fábrica.
-* **Arquitetura e Tecnologias:** Java 17, Spring Boot 3, Spring Data JPA, PostgreSQL, Docker e JUnit.
-* **Diferencial Técnico:** Desenvolvido sob o padrão de **Monolito Modular** para garantir baixo acoplamento e isolamento de domínios (PCP/Materiais), com decisões de design rigorosamente documentadas via **ADRs** (Architectural Decision Records).
-
----
-
 ## 🛠️ Stack Tecnológico
 
 ### Backend & Data Science
@@ -55,17 +46,17 @@ Sistema proprietário focado em simulação de capacidade crítica, programaçã
 
 | Repo | Link | Obs |
 | :--- | :--- | :--- |
-| Bootcamp Suzano Python Developer - DIO | [GitLab](https://gitlab.com/rapassos/DIO-bootcampSuzanoPythonDeveloper) | Repositório do Bootcamp - Suzano - Python Developer |
-| Construindo páginas para a internet com Bootstrap - DIO | [GitLab](https://gitlab.com/rapassos/DIO-construindoPaginasParaInternetComBootstrap) | Repositório do Curso - Construindo páginas para internet com Bootstrap |
-| Curso C - Programação Descomplicada | [GitLab](https://gitlab.com/rapassos/cursoC) | Repositório do curso Linguagem C Descomplicada |
-| Desafio - Criando um sistema bancário com python | [GitLab](https://gitlab.com/rapassos/DIO-desafioCriandoUmSistemaBancarioComPython) | 3 versões evolutivas |
-| Introdução ao Git e Github - DIO | [GitLab](https://gitlab.com/rapassos/DIO-introducaoAoGitEGithub) | Repositório do curso de introdução ao git e github (neste caso Gitlab) |
-| Introdução ao PHP Moderno - DIO | [GitLab](https://gitlab.com/rapassos/DIO-introducaoAoPhpModerno) | Repositório do curso básico de introdução ao PHP moderno - POO, Composer e boas práticas |
-| Javascript ES6 Essencial - DIO | [GitLab](https://gitlab.com/rapassos/DIO-javascriptES6Essencial) | Repositório do curso de Javascript padrão ES6 |
-| Joga da forca - Java | [GitLab](https://gitlab.com/rapassos/jogoDaForcaJava) | Jogo da forca em Java |
-| Laboratório Open Source - DIO | [GitHub](https://github.com/rapassos/dio-lab-open-source) | Repositório do lab "Contribuindo em um Projeto Open Source no GitHub" |
-| Programação para Internet com Javascript - DIO | [GitLab](https://gitlab.com/rapassos/DIO-programacaoParaInternetComJavascript) | - |
-| Trilha Python Dio (Fork) - DIO | [GitLab](https://gitlab.com/rapassos/DIO-trilhaPythonDioFork) | Fork da trilha Python da DIO - Material de referência e exercícios |
+| Bootcamp Suzano Python Developer - DIO | [GitLab](https://gitlab.com/rpguima/DIO-bootcampSuzanoPythonDeveloper) | Repositório do Bootcamp - Suzano - Python Developer |
+| Construindo páginas para a internet com Bootstrap - DIO | [GitLab](https://gitlab.com/rpguima/DIO-construindoPaginasParaInternetComBootstrap) | Repositório do Curso - Construindo páginas para internet com Bootstrap |
+| Curso C - Programação Descomplicada | [GitLab](https://gitlab.com/rpguima/cursoC) | Repositório do curso Linguagem C Descomplicada |
+| Desafio - Criando um sistema bancário com python | [GitLab](https://gitlab.com/rpguima/DIO-desafioCriandoUmSistemaBancarioComPython) | 3 versões evolutivas |
+| Introdução ao Git e Github - DIO | [GitLab](https://gitlab.com/rpguima/DIO-introducaoAoGitEGithub) | Repositório do curso de introdução ao git e github (neste caso Gitlab) |
+| Introdução ao PHP Moderno - DIO | [GitLab](https://gitlab.com/rpguima/DIO-introducaoAoPhpModerno) | Repositório do curso básico de introdução ao PHP moderno - POO, Composer e boas práticas |
+| Javascript ES6 Essencial - DIO | [GitLab](https://gitlab.com/rpguima/DIO-javascriptES6Essencial) | Repositório do curso de Javascript padrão ES6 |
+| Joga da forca - Java | [GitLab](https://gitlab.com/rpguima/jogoDaForcaJava) | Jogo da forca em Java |
+| Laboratório Open Source - DIO | [GitHub](https://github.com/rpguima/dio-lab-open-source) | Repositório do lab "Contribuindo em um Projeto Open Source no GitHub" |
+| Programação para Internet com Javascript - DIO | [GitLab](https://gitlab.com/rpguima/DIO-programacaoParaInternetComJavascript) | - |
+| Trilha Python Dio (Fork) - DIO | [GitLab](https://gitlab.com/rpguima/DIO-trilhaPythonDioFork) | Fork da trilha Python da DIO - Material de referência e exercícios |
 
 
 ---
@@ -87,9 +78,9 @@ Sistema proprietário focado em simulação de capacidade crítica, programaçã
 
 ## 📊 GitHub Stats
 
-![Rafael's GitHub stats](https://streak-stats.demolab.com?user=rapassos&theme=tokyonight&locale=pt_BR)
+![Rafael's GitHub stats](https://streak-stats.demolab.com?user=rpguima&theme=tokyonight&locale=pt_BR)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=rapassos&layout=compact&theme=tokyonight&hide=jupyter%20notebook,html)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=rpguima&layout=compact&theme=tokyonight&hide=jupyter%20notebook,html)
 
 ---
 
@@ -111,9 +102,9 @@ Sistema proprietário focado em simulação de capacidade crítica, programaçã
 ## 📫 Contato
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/rapassos)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rapassos@gmail.com)
-[![GitLab](https://img.shields.io/badge/GitLab-FCA121?style=for-the-badge&logo=gitlab&logoColor=white)](https://gitlab.com/rapassos)
-[![GitHub](https://img.shields.io/badge/GitHub-333333?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rapassos)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rafale@rpguima.com.br)
+[![GitLab](https://img.shields.io/badge/GitLab-FCA121?style=for-the-badge&logo=gitlab&logoColor=white)](https://gitlab.com/rpguima)
+[![GitHub](https://img.shields.io/badge/GitHub-333333?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rpguima)
 
 
 ---
